@@ -1,0 +1,17 @@
+{
+  "files.associations": {
+    "algorithm": "c",
+    "random": "c",
+    "system_error": "c",
+    "array": "c",
+    "functional": "c",
+    "tuple": "c",
+    "type_traits": "c",
+    "utility": "c",
+    "mosfhet.h": "c",
+    "lfsr.h": "c",
+    "noise_util.h": "c",
+    "string_view": "c",
+    "initializer_list": "c"
+  }
+}
